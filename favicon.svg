@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Runscope">
+  <rect width="64" height="64" rx="14" fill="#0b1224"/>
+  <path d="M14 18h30a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H14V18z" fill="none" stroke="#f8fafc" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M44 18v28" fill="none" stroke="#0b1224" stroke-width="5"/>
+  <path d="M18 28h22" stroke="#3b82f6" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M18 24c4 0 6-2 8-2s4 2 8 2" fill="none" stroke="#3b82f6" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M18 34h22" stroke="#14b8a6" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M18 30c3 0 5 3 8 3s5-3 8-3" fill="none" stroke="#14b8a6" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M18 40h22" stroke="#a78bfa" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M18 36c3 0 5 2 8 2s5-2 8-2" fill="none" stroke="#a78bfa" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M18 46h22" stroke="#94a3b8" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M18 42c3 0 5-2 8-2s5 2 8 2" fill="none" stroke="#94a3b8" stroke-width="2.8" stroke-linecap="round"/>
+</svg>
