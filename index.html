@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Runscope — client-side ECU log analysis. Your log files stay on your device." />
+  <meta name="description" content="Runscope release notes." />
   <meta name="theme-color" content="#0b1224" />
   <meta property="og:title" content="Runscope" />
-  <meta property="og:description" content="Client-side ECU log analysis for CSV and TXT tuning logs." />
+  <meta property="og:description" content="Release notes and brand assets." />
   <meta property="og:image" content="./og-image.png" />
-  <title>Runscope — Client-side ECU log analysis</title>
+  <title>Runscope</title>
   <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
   <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png" />
   <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
@@ -16,11 +16,9 @@
     :root {
       color-scheme: dark;
       --bg: #070b14;
-      --panel: #0f172a;
       --text: #e2e8f0;
       --muted: #94a3b8;
       --accent: #3b82f6;
-      --accent-2: #14b8a6;
       --border: rgba(148, 163, 184, 0.18);
     }
     * { box-sizing: border-box; }
@@ -30,88 +28,41 @@
       font-family: Inter, Segoe UI, system-ui, sans-serif;
       background:
         radial-gradient(circle at top, rgba(59, 130, 246, 0.12), transparent 40%),
-        radial-gradient(circle at 80% 20%, rgba(20, 184, 166, 0.08), transparent 35%),
         var(--bg);
       color: var(--text);
       line-height: 1.6;
     }
     .wrap {
-      width: min(920px, calc(100% - 32px));
+      width: min(720px, calc(100% - 32px));
       margin: 0 auto;
-      padding: 48px 0 64px;
+      padding: 64px 0;
     }
     header {
       display: grid;
       gap: 20px;
       align-items: center;
       grid-template-columns: 96px 1fr;
-      margin-bottom: 36px;
+      margin-bottom: 28px;
     }
     header img {
       width: 96px;
       height: 96px;
       border-radius: 22px;
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
     }
-    h1 {
-      margin: 0 0 6px;
-      font-size: clamp(2rem, 5vw, 2.8rem);
-      letter-spacing: -0.03em;
-    }
-    .subtitle {
-      margin: 0;
-      color: var(--muted);
-      font-size: 1.05rem;
-    }
-    .grid {
-      display: grid;
-      gap: 16px;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      margin: 28px 0;
-    }
-    .card {
-      background: rgba(15, 23, 42, 0.82);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 18px 20px;
-    }
-    .card h2 {
-      margin: 0 0 8px;
-      font-size: 1rem;
-    }
-    .card p, .card ul {
-      margin: 0;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-    .card ul {
-      padding-left: 18px;
-    }
-    .actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 24px;
-    }
+    h1 { margin: 0 0 6px; font-size: 2.2rem; letter-spacing: -0.03em; }
+    .subtitle { margin: 0; color: var(--muted); }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
     .btn {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
       padding: 11px 16px;
       border-radius: 12px;
       text-decoration: none;
       font-weight: 600;
       font-size: 0.95rem;
     }
-    .btn-primary {
-      background: linear-gradient(135deg, var(--accent), #2563eb);
-      color: white;
-    }
-    .btn-secondary {
-      border: 1px solid var(--border);
-      color: var(--text);
-      background: rgba(255, 255, 255, 0.03);
-    }
+    .btn-primary { background: linear-gradient(135deg, var(--accent), #2563eb); color: white; }
+    .btn-secondary { border: 1px solid var(--border); color: var(--text); }
     footer {
       margin-top: 40px;
       padding-top: 20px;
@@ -119,55 +70,25 @@
       color: var(--muted);
       font-size: 0.9rem;
     }
-    code {
-      background: rgba(255, 255, 255, 0.06);
-      padding: 2px 6px;
-      border-radius: 6px;
-    }
   </style>
 </head>
 <body>
   <div class="wrap">
     <header>
-      <img src="./icons/icon-192.png" width="96" height="96" alt="Runscope app icon" />
+      <img src="./icons/icon-192.png" width="96" height="96" alt="Runscope" />
       <div>
         <h1>Runscope</h1>
-        <p class="subtitle">Client-side ECU log analysis. Upload, inspect, and compare run data in the browser — no server upload required.</p>
+        <p class="subtitle">Release notes and brand assets.</p>
       </div>
     </header>
 
     <div class="actions">
-      <a class="btn btn-primary" href="https://github.com/Everlasting-dev/runscope/releases">Download releases</a>
-      <a class="btn btn-secondary" href="https://github.com/Everlasting-dev/runscope/blob/main/README.md">Documentation</a>
-      <a class="btn btn-secondary" href="https://github.com/Everlasting-dev/runscope/blob/main/CHANGELOG.md">Changelog</a>
-    </div>
-
-    <div class="grid">
-      <section class="card">
-        <h2>Features</h2>
-        <ul>
-          <li>Time Plot and Analysis views</li>
-          <li>Cursor snapping and raw readouts</li>
-          <li>Session caching for quick switching</li>
-          <li>Responsive desktop and mobile UI</li>
-        </ul>
-      </section>
-      <section class="card">
-        <h2>Privacy</h2>
-        <p>Runscope parses files locally in your browser. Your log files stay on your device during normal use.</p>
-      </section>
-      <section class="card">
-        <h2>Supported formats</h2>
-        <p><code>.csv</code>, <code>.txt</code>, <code>.log</code>, and ECU exports with time-series columns, including EcuTek-compatible files where applicable.</p>
-      </section>
-      <section class="card">
-        <h2>Repository scope</h2>
-        <p>This public repository contains documentation, release notes, and brand assets only. Application source code is not published here.</p>
-      </section>
+      <a class="btn btn-primary" href="https://github.com/Everlasting-dev/runscope/releases">Releases</a>
+      <a class="btn btn-secondary" href="https://github.com/Everlasting-dev/runscope/blob/main/README.md">Readme</a>
     </div>
 
     <footer>
-      Made by AK Everlasting Dev · v1.3.0
+      AK Everlasting Dev
     </footer>
   </div>
 </body>
